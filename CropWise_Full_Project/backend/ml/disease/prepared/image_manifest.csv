@@ -1,0 +1,990 @@
+image_file,image_path,crop,diagnoses,annotation_count,crop_conflict
+images/00001.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00001.jpg,"[""Broad bean""]","[""Healthy""]",1,False
+images/00002.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00002.jpg,"[""Guava""]","[""Healthy""]",1,False
+images/00003.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00003.jpg,"[""Tomato""]","[""Leaf Curl Virus"", ""Whiteflies""]",1,False
+images/00004.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00004.jpg,"[""Cauliflower""]","[""Boron Deficiency""]",1,False
+images/00005.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00005.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00006.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00006.jpg,"[""Tomato""]","[""Fruit Borer""]",1,False
+images/00007.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00007.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00008.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00008.jpg,"[""Curry leaf""]","[""Scale Insects"", ""Sooty Mold""]",1,False
+images/00009.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00009.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00010.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00010.jpg,"[""Mustard""]","[""Aphids""]",1,False
+images/00011.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00011.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00012.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00012.jpg,"[""Groundnut""]","[""Collar Rot""]",1,False
+images/00013.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00013.jpg,"[""Coriander""]","[""Healthy""]",1,False
+images/00014.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00014.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00015.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00015.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00016.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00016.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00017.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00017.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00018.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00018.jpg,"[""Marigold""]","[""Healthy""]",1,False
+images/00019.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00019.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00020.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00020.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites""]",1,False
+images/00021.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00021.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00022.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00022.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00023.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00023.jpg,"[""Cucumber""]","[""Downy Mildew""]",1,False
+images/00024.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00024.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00025.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00025.jpg,"[""Canola""]","[""Healthy""]",1,False
+images/00026.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00026.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites"", ""Thrips""]",1,False
+images/00027.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00027.jpg,"[""Garlic""]","[""Healthy""]",1,False
+images/00028.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00028.jpg,"[""Maize""]","[""Stem Borer""]",1,False
+images/00029.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00029.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00030.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00030.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00031.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00031.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00032.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00032.jpg,"[""Cowpea""]","[""Healthy""]",1,False
+images/00033.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00033.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00034.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00034.jpg,"[""Wheat""]","[""Nitrogen Deficiency""]",1,False
+images/00035.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00035.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00036.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00036.jpg,"[""Groundnut""]","[""Leaf Miner""]",1,False
+images/00037.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00037.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00038.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00038.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00039.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00039.jpg,"[""Peas""]","[""Healthy""]",1,False
+images/00040.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00040.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00041.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00041.jpg,"[""Cowpea""]","[""Mosaic Virus""]",1,False
+images/00042.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00042.jpg,"[""Guava""]","[""Healthy""]",1,False
+images/00043.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00043.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00044.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00044.jpg,"[""Maize""]","[""Fall Armyworm""]",2,False
+images/00045.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00045.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",2,False
+images/00046.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00046.jpg,"[""Tomato""]","[""Potassium Deficiency""]",1,False
+images/00047.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00047.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00048.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00048.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00049.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00049.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00050.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00050.jpg,"[""Bean""]","[""Mites""]",1,False
+images/00051.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00051.jpg,"[""Arhar""]","[""Aphids""]",1,False
+images/00052.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00052.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00053.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00053.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00054.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00054.jpg,"[""Pea""]","[""Powdery Mildew""]",1,False
+images/00055.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00055.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00056.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00056.jpg,"[""Paddy""]","[""Potassium Deficiency""]",1,False
+images/00057.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00057.jpg,"[""Cabbage""]","[""Nitrogen Deficiency""]",1,False
+images/00058.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00058.jpg,"[""Groundnut""]","[""Collar Rot"", ""Leaf Spot""]",1,False
+images/00059.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00059.jpg,"[""Kidney bean""]","[""Aphids""]",1,False
+images/00060.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00060.jpg,"[""Watermelon""]","[""Mosaic Virus"", ""Nitrogen Deficiency""]",1,False
+images/00061.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00061.jpg,"[""Tomato""]","[""Late Blight""]",1,False
+images/00062.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00062.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00063.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00063.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00064.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00064.jpg,"[""Chilli""]","[""Nitrogen Deficiency""]",1,False
+images/00065.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00065.jpg,"[""Paddy""]","[""Stem Borer""]",1,False
+images/00066.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00066.jpg,"[""Crossandra""]","[""Healthy""]",1,False
+images/00067.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00067.jpg,"[""Tomato""]","[""Fruit Borer""]",1,False
+images/00068.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00068.jpg,"[""Garlic""]","[""Healthy""]",1,False
+images/00069.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00069.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00070.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00070.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00071.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00071.jpg,"[""Pumpkin""]","[""Healthy""]",1,False
+images/00072.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00072.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00073.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00073.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00074.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00074.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00075.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00075.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00076.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00076.jpg,"[""Paddy""]","[""Blast""]",1,False
+images/00077.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00077.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00078.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00078.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00079.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00079.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00080.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00080.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00081.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00081.jpg,"[""Wheat""]","[""Armyworm""]",1,False
+images/00082.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00082.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00083.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00083.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00084.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00084.jpg,"[""Onion""]","[""Onion Maggot"", ""Purple Blotch""]",1,False
+images/00085.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00085.jpg,"[""Cotton""]","[""Bollworm""]",1,False
+images/00086.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00086.jpg,"[""Maize""]","[""Banded Leaf and Sheath Blight""]",1,False
+images/00087.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00087.jpg,"[""Cowpea""]","[""Healthy""]",1,False
+images/00088.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00088.jpg,"[""Bitter gourd""]","[""Healthy""]",1,False
+images/00089.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00089.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00090.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00090.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00091.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00091.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00092.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00092.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00093.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00093.jpg,"[""Tobacco""]","[""Whiteflies""]",1,False
+images/00094.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00094.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00095.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00095.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00096.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00096.jpg,"[""Groundnut""]","[""Aphids""]",1,False
+images/00097.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00097.jpg,"[""Maize""]","[""Turcicum Leaf Blight""]",1,False
+images/00098.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00098.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00099.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00099.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00100.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00100.jpg,"[""Bean""]","[""Aphids""]",1,False
+images/00101.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00101.jpg,"[""Papaya""]","[""Papaya Mealybug""]",1,False
+images/00102.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00102.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00103.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00103.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00104.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00104.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00105.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00105.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00106.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00106.jpg,"[""Mango""]","[""Mealybugs""]",1,False
+images/00107.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00107.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00108.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00108.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00109.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00109.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00110.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00110.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00111.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00111.jpg,"[""Peas""]","[""Healthy""]",1,False
+images/00112.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00112.jpg,"[""Chickpea""]","[""Nitrogen Deficiency""]",1,False
+images/00113.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00113.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00114.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00114.jpg,"[""Cotton""]","[""Jassids""]",1,False
+images/00115.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00115.jpg,"[""Soybean""]","[""Aphids"", ""Bacterial Blight""]",1,False
+images/00116.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00116.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00117.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00117.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00118.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00118.jpg,"[""Okra""]","[""Powdery Mildew""]",1,False
+images/00119.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00119.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00120.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00120.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00121.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00121.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00122.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00122.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00123.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00123.jpg,"[""Ridge gourd""]","[""Downy Mildew""]",1,False
+images/00124.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00124.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00125.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00125.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00126.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00126.jpg,"[""Mango""]","[""Bacterial Canker"", ""Mango Hopper"", ""Mealybugs""]",1,False
+images/00127.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00127.jpg,"[""Mustard""]","[""Aphids""]",1,False
+images/00128.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00128.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00129.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00129.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00130.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00130.jpg,"[""Maize""]","[""Fall Armyworm"", ""Stem Borer""]",1,False
+images/00131.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00131.jpg,"[""Banana""]","[""Sigatoka Leaf Spot""]",1,False
+images/00132.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00132.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00133.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00133.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites"", ""Thrips""]",1,False
+images/00134.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00134.jpg,"[""Papaya""]","[""Papaya Mealybug""]",1,False
+images/00135.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00135.jpg,"[""Maize""]","[""Turcicum Leaf Blight""]",1,False
+images/00136.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00136.jpg,"[""Mango""]","[""Boron Deficiency""]",1,False
+images/00137.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00137.jpg,"[""Chickpea""]","[""Botrytis Gray Mold""]",1,False
+images/00138.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00138.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00139.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00139.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00140.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00140.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00141.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00141.jpg,"[""Bean""]","[""Bean Beetle"", ""Pod Borer""]",1,False
+images/00142.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00142.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00143.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00143.jpg,"[""Bitter gourd""]","[""Downy Mildew""]",1,False
+images/00144.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00144.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00145.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00145.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00146.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00146.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00147.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00147.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00148.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00148.jpg,"[""Papaya""]","[""Anthracnose""]",1,False
+images/00149.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00149.jpg,"[""Okra""]","[""Thrips""]",1,False
+images/00150.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00150.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00151.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00151.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00152.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00152.jpg,"[""Tomato""]","[""Healthy""]",2,False
+images/00153.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00153.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00154.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00154.jpg,"[""Papaya""]","[""Anthracnose""]",1,False
+images/00155.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00155.jpg,"[""Rice""]","[""Blast""]",1,False
+images/00156.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00156.jpg,"[""Bitter gourd""]","[""Healthy""]",1,False
+images/00157.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00157.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00158.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00158.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00159.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00159.jpg,"[""Chickpea""]","[""Fusarium Wilt""]",1,False
+images/00160.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00160.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00161.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00161.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00162.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00162.jpg,"[""Garlic""]","[""Healthy""]",1,False
+images/00163.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00163.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00164.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00164.jpg,"[""Mustard""]","[""Healthy""]",2,False
+images/00165.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00165.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00166.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00166.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00167.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00167.jpg,"[""Brinjal""]","[""Mites"", ""Phomopsis Blight"", ""Wilt""]",2,False
+images/00168.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00168.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00169.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00169.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00170.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00170.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00171.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00171.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00172.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00172.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00173.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00173.jpg,"[""Brinjal""]","[""Mites"", ""Phomopsis Blight""]",1,False
+images/00174.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00174.jpg,"[""Ridge gourd""]","[""Powdery Mildew""]",1,False
+images/00175.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00175.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00176.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00176.jpg,"[""Cabbage""]","[""Diamondback Moth"", ""Downy Mildew""]",1,False
+images/00177.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00177.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00178.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00178.jpg,"[""Onion""]","[""Downy Mildew""]",1,False
+images/00179.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00179.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00180.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00180.jpg,"[""Mustard""]","[""Downy Mildew""]",1,False
+images/00181.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00181.jpg,"[""Paddy""]","[""Blast""]",1,False
+images/00182.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00182.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00183.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00183.jpg,"[""Tomato""]","[""Fruit Borer"", ""Leaf Curl Virus""]",1,False
+images/00184.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00184.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00185.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00185.jpg,"[""Turmeric""]","[""Healthy""]",1,False
+images/00186.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00186.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00187.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00187.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00188.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00188.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00189.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00189.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00190.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00190.jpg,"[""Rice""]","[""Blast""]",1,False
+images/00191.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00191.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00192.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00192.jpg,"[""Potato""]","[""Aphids"", ""Early Blight"", ""Potassium Deficiency""]",2,False
+images/00193.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00193.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00194.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00194.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00195.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00195.jpg,"[""Pigeon Pea""]","[""Boron Deficiency"", ""Pod Borer""]",1,False
+images/00196.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00196.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00197.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00197.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00198.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00198.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00199.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00199.jpg,"[""Papaya""]","[""Anthracnose""]",1,False
+images/00200.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00200.jpg,"[""Strawberry""]","[""Healthy""]",1,False
+images/00201.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00201.jpg,"[""Maize""]","[""Turcicum Leaf Blight""]",1,False
+images/00202.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00202.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00203.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00203.jpg,"[""Papaya""]","[""Papaya Mealybug"", ""Papaya Ring Spot Virus""]",1,False
+images/00204.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00204.jpg,"[""Banana""]","[""Banana Weevil"", ""Sigatoka Leaf Spot""]",1,False
+images/00205.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00205.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00206.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00206.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00207.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00207.jpg,"[""Onion""]","[""Downy Mildew""]",1,False
+images/00208.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00208.jpg,"[""Onion""]","[""Purple Blotch"", ""Stemphylium Blight""]",1,False
+images/00209.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00209.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00210.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00210.jpg,"[""Rose""]","[""Healthy""]",1,False
+images/00211.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00211.jpg,"[""Spinach""]","[""Aphids""]",1,False
+images/00212.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00212.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00213.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00213.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00214.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00214.jpg,"[""Bean""]","[""Healthy""]",1,False
+images/00215.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00215.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00216.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00216.jpg,"[""Cabbage""]","[""Healthy""]",1,False
+images/00217.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00217.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00218.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00218.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00219.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00219.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00220.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00220.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00221.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00221.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00222.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00222.jpg,"[""Mango""]","[""Mealybugs""]",1,False
+images/00223.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00223.jpg,"[""Tomato""]","[""Early Blight"", ""Fruit Borer""]",1,False
+images/00224.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00224.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00225.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00225.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00226.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00226.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00227.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00227.jpg,"[""Groundnut""]","[""Leaf Miner"", ""Leaf Spot""]",1,False
+images/00228.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00228.jpg,"[""Potato""]","[""Bacterial Wilt"", ""Cutworms""]",1,False
+images/00229.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00229.jpg,"[""Potato""]","[""Aphids"", ""Common Scab""]",1,False
+images/00230.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00230.jpg,"[""Tomato""]","[""Bacterial Wilt""]",1,False
+images/00231.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00231.jpg,"[""Cucumber""]","[""Healthy""]",1,False
+images/00232.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00232.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00233.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00233.jpg,"[""Mango""]","[""Anthracnose"", ""Bacterial Canker""]",2,False
+images/00234.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00234.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00235.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00235.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00236.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00236.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00237.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00237.jpg,"[""Brinjal""]","[""Phomopsis Blight"", ""Shoot and Fruit Borer""]",1,False
+images/00238.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00238.jpg,"[""Rose""]","[""Powdery Mildew""]",1,False
+images/00239.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00239.jpg,"[""Groundnut""]","[""Healthy""]",1,False
+images/00240.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00240.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00241.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00241.jpg,"[""Mango""]","[""Potassium Deficiency""]",1,False
+images/00242.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00242.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00243.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00243.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00244.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00244.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00245.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00245.jpg,"[""Cauliflower""]","[""Downy Mildew""]",1,False
+images/00246.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00246.jpg,"[""Groundnut""]","[""Aphids"", ""Leaf Spot""]",1,False
+images/00247.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00247.jpg,"[""Bottle gourd""]","[""Aphids""]",1,False
+images/00248.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00248.jpg,"[""Medicinal plants""]","[""Potassium Deficiency""]",1,False
+images/00249.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00249.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites""]",1,False
+images/00250.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00250.jpg,"[""Maize""]","[""Stem Borer""]",1,False
+images/00251.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00251.jpg,"[""Bitter gourd""]","[""Powdery Mildew""]",1,False
+images/00252.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00252.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00253.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00253.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00254.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00254.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00255.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00255.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00256.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00256.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00257.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00257.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00258.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00258.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00259.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00259.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00260.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00260.jpg,"[""Banana""]","[""Sigatoka Leaf Spot""]",1,False
+images/00261.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00261.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00262.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00262.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00263.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00263.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00264.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00264.jpg,"[""Radish""]","[""Healthy""]",1,False
+images/00265.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00265.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites"", ""Thrips""]",1,False
+images/00266.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00266.jpg,"[""Groundnut"", ""Potato""]","[""Aphids"", ""Late Blight"", ""Leaf Spot""]",2,True
+images/00267.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00267.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00268.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00268.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00269.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00269.jpg,"[""Turmeric""]","[""Scale Insects""]",1,False
+images/00270.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00270.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00271.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00271.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00272.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00272.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00273.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00273.jpg,"[""Mango""]","[""Bacterial Canker""]",1,False
+images/00274.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00274.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00275.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00275.jpg,"[""Cabbage""]","[""Cabbage Looper""]",1,False
+images/00276.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00276.jpg,"[""Potato""]","[""Aphids"", ""Healthy""]",2,False
+images/00277.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00277.jpg,"[""Bitter gourd""]","[""Healthy""]",1,False
+images/00278.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00278.jpg,"[""Kidney bean""]","[""Cutworms""]",1,False
+images/00279.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00279.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00280.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00280.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00281.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00281.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00282.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00282.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00283.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00283.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00284.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00284.jpg,"[""Citrus""]","[""Citrus Psyllid""]",1,False
+images/00285.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00285.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00286.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00286.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00287.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00287.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00288.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00288.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00289.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00289.jpg,"[""Maize""]","[""Stem Borer"", ""Turcicum Leaf Blight""]",1,False
+images/00290.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00290.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00291.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00291.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00292.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00292.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00293.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00293.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00294.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00294.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00295.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00295.jpg,"[""Rose""]","[""Healthy""]",1,False
+images/00296.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00296.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00297.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00297.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00298.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00298.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00299.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00299.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00300.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00300.jpg,"[""Citrus""]","[""Leaf Miner""]",1,False
+images/00301.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00301.jpg,"[""Red gram""]","[""Powdery Mildew""]",1,False
+images/00302.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00302.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00303.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00303.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00304.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00304.jpg,"[""Brinjal""]","[""Phomopsis Blight"", ""Shoot and Fruit Borer""]",1,False
+images/00305.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00305.jpg,"[""Cabbage""]","[""Diamondback Moth""]",1,False
+images/00306.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00306.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00307.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00307.jpg,"[""Chickpea""]","[""Thrips""]",1,False
+images/00308.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00308.jpg,"[""Tomato""]","[""Early Blight""]",1,False
+images/00309.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00309.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00310.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00310.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00311.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00311.jpg,"[""Mustard""]","[""Aphids""]",1,False
+images/00312.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00312.jpg,"[""Groundnut""]","[""Leaf Miner""]",1,False
+images/00313.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00313.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00314.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00314.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00315.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00315.jpg,"[""Chilli""]","[""Nitrogen Deficiency"", ""Thrips""]",1,False
+images/00316.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00316.jpg,"[""Rose""]","[""Healthy""]",1,False
+images/00317.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00317.jpg,"[""Groundnut""]","[""Healthy""]",1,False
+images/00318.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00318.jpg,"[""Chikoo""]","[""Cutworms""]",1,False
+images/00319.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00319.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00320.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00320.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00321.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00321.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00322.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00322.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00323.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00323.jpg,"[""Guava""]","[""Rust""]",1,False
+images/00324.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00324.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00325.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00325.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00326.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00326.jpg,"[""Bhindi"", ""Strawberry""]","[""Aphids"", ""Jassids"", ""Thrips""]",2,True
+images/00327.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00327.jpg,"[""Groundnut""]","[""Collar Rot""]",2,False
+images/00328.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00328.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00329.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00329.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00330.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00330.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00331.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00331.jpg,"[""Tomato""]","[""Leaf Miner""]",1,False
+images/00332.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00332.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00333.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00333.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00334.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00334.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00335.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00335.jpg,"[""Tobacco""]","[""Potassium Deficiency""]",1,False
+images/00336.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00336.jpg,"[""Custard apple""]","[""Powdery Mildew""]",1,False
+images/00337.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00337.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00338.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00338.jpg,"[""Mango""]","[""Potassium Deficiency""]",1,False
+images/00339.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00339.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00340.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00340.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00341.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00341.jpg,"[""Rice""]","[""Rice Bug""]",1,False
+images/00342.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00342.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus"", ""Whiteflies""]",1,False
+images/00343.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00343.jpg,"[""Arhar""]","[""Healthy""]",1,False
+images/00344.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00344.jpg,"[""Gram""]","[""Scale Insects""]",1,False
+images/00345.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00345.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00346.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00346.jpg,"[""Citrus""]","[""Citrus Canker""]",1,False
+images/00347.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00347.jpg,"[""Cucumber""]","[""Squash Bug""]",1,False
+images/00348.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00348.jpg,"[""Banana""]","[""Healthy"", ""Sigatoka Leaf Spot""]",2,False
+images/00349.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00349.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00350.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00350.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00351.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00351.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00352.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00352.jpg,"[""Pumpkin""]","[""Aphids""]",1,False
+images/00353.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00353.jpg,"[""Bean""]","[""Aphids""]",1,False
+images/00354.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00354.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00355.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00355.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00356.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00356.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00357.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00357.jpg,"[""Tomato""]","[""Late Blight"", ""Leaf Miner""]",1,False
+images/00358.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00358.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00359.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00359.jpg,"[""Mango""]","[""Anthracnose"", ""Boron Deficiency""]",1,False
+images/00360.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00360.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00361.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00361.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00362.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00362.jpg,"[""Squash""]","[""Powdery Mildew""]",1,False
+images/00363.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00363.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00364.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00364.jpg,"[""Tomato""]","[""Bacterial Wilt"", ""Whiteflies""]",1,False
+images/00365.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00365.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00366.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00366.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00367.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00367.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00368.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00368.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00369.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00369.jpg,"[""Aparajita""]","[""Healthy""]",1,False
+images/00370.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00370.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00371.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00371.jpg,"[""Bitter gourd""]","[""Healthy""]",1,False
+images/00372.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00372.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00373.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00373.jpg,"[""Moringa""]","[""Aphids""]",1,False
+images/00374.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00374.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00375.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00375.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00376.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00376.jpg,"[""Potato""]","[""Cutworms"", ""Potato Tuber Moth""]",1,False
+images/00377.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00377.jpg,"[""Guava""]","[""Healthy""]",1,False
+images/00378.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00378.jpg,"[""Cabbage"", ""Cauliflower""]","[""Cutworms"", ""Diamondback Moth""]",2,True
+images/00379.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00379.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00380.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00380.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00381.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00381.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00382.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00382.jpg,"[""Banana""]","[""Healthy""]",1,False
+images/00383.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00383.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00384.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00384.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00385.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00385.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00386.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00386.jpg,"[""Pomegranate""]","[""Scale Insects""]",1,False
+images/00387.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00387.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00388.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00388.jpg,"[""Potato""]","[""Aphids"", ""Common Scab""]",2,False
+images/00389.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00389.jpg,"[""Maize""]","[""Turcicum Leaf Blight""]",1,False
+images/00390.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00390.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00391.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00391.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00392.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00392.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00393.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00393.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00394.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00394.jpg,"[""Bottle gourd""]","[""Fruit Fly""]",1,False
+images/00395.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00395.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00396.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00396.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00397.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00397.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00398.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00398.jpg,"[""Citrus""]","[""Leaf Miner""]",1,False
+images/00399.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00399.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00400.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00400.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00401.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00401.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00402.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00402.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00403.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00403.jpg,"[""Citrus""]","[""Leaf Miner""]",1,False
+images/00404.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00404.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00405.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00405.jpg,"[""Bean""]","[""Healthy""]",1,False
+images/00406.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00406.jpg,"[""Tomato""]","[""Nitrogen Deficiency""]",1,False
+images/00407.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00407.jpg,"[""Ridge gourd""]","[""Powdery Mildew""]",1,False
+images/00408.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00408.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00409.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00409.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00410.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00410.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00411.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00411.jpg,"[""Cauliflower""]","[""Boron Deficiency""]",1,False
+images/00412.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00412.jpg,"[""Bean""]","[""Mosaic Virus"", ""Powdery Mildew""]",1,False
+images/00413.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00413.jpg,"[""Lemon""]","[""Citrus Psyllid"", ""Scab""]",1,False
+images/00414.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00414.jpg,"[""Fruit trees""]","[""Healthy""]",1,False
+images/00415.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00415.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00416.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00416.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00417.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00417.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00418.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00418.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00419.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00419.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00420.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00420.jpg,"[""Guava""]","[""Bark Eating Caterpillar"", ""Potassium Deficiency""]",1,False
+images/00421.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00421.jpg,"[""Groundnut""]","[""Aphids"", ""Leaf Spot""]",1,False
+images/00422.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00422.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00423.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00423.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00424.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00424.jpg,"[""Bean""]","[""Bacterial Blight""]",1,False
+images/00425.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00425.jpg,"[""Onion""]","[""Purple Blotch""]",1,False
+images/00426.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00426.jpg,"[""Tomato""]","[""Early Blight""]",1,False
+images/00427.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00427.jpg,"[""Wheat""]","[""Stripe Rust""]",1,False
+images/00428.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00428.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00429.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00429.jpg,"[""Red gram""]","[""Healthy""]",1,False
+images/00430.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00430.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00431.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00431.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00432.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00432.jpg,"[""Bitter gourd""]","[""Whiteflies""]",1,False
+images/00433.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00433.jpg,"[""Wheat""]","[""Loose Smut""]",1,False
+images/00434.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00434.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00435.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00435.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00436.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00436.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00437.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00437.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00438.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00438.jpg,"[""Brinjal""]","[""Mites"", ""Phomopsis Blight""]",1,False
+images/00439.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00439.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00440.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00440.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00441.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00441.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00442.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00442.jpg,"[""Banana""]","[""Banana Weevil"", ""Sigatoka Leaf Spot""]",1,False
+images/00443.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00443.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00444.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00444.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00445.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00445.jpg,"[""Brinjal""]","[""Mites"", ""Shoot and Fruit Borer"", ""Wilt""]",2,False
+images/00446.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00446.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00447.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00447.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites""]",1,False
+images/00448.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00448.jpg,"[""Sponge gourd""]","[""Powdery Mildew""]",1,False
+images/00449.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00449.jpg,"[""Papaya""]","[""Anthracnose""]",1,False
+images/00450.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00450.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00451.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00451.jpg,"[""Moringa""]","[""Healthy""]",1,False
+images/00452.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00452.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00453.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00453.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00454.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00454.jpg,"[""Bean""]","[""Nitrogen Deficiency""]",1,False
+images/00455.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00455.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00456.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00456.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00457.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00457.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00458.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00458.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00459.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00459.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00460.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00460.jpg,"[""Chickpea""]","[""Ascochyta Blight"", ""Botrytis Gray Mold""]",1,False
+images/00461.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00461.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00462.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00462.jpg,"[""Rice""]","[""Sheath Blight"", ""Thrips""]",1,False
+images/00463.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00463.jpg,"[""Bottle gourd""]","[""Powdery Mildew""]",1,False
+images/00464.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00464.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00465.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00465.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00466.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00466.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00467.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00467.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites"", ""Thrips""]",1,False
+images/00468.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00468.jpg,"[""Mango""]","[""Bacterial Canker"", ""Mango Hopper""]",1,False
+images/00469.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00469.jpg,"[""Cauliflower""]","[""Downy Mildew""]",1,False
+images/00470.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00470.jpg,"[""Pumpkin""]","[""Healthy""]",1,False
+images/00471.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00471.jpg,"[""Papaya""]","[""Healthy""]",2,False
+images/00472.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00472.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00473.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00473.jpg,"[""Mustard""]","[""Aphids""]",1,False
+images/00474.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00474.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00475.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00475.jpg,"[""Wheat""]","[""Phosphorus Deficiency""]",1,False
+images/00476.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00476.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00477.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00477.jpg,"[""Lemon""]","[""Leaf Miner"", ""Melanose""]",1,False
+images/00478.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00478.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00479.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00479.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00480.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00480.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00481.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00481.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00482.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00482.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00483.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00483.jpg,"[""Citrus""]","[""Scale Insects""]",1,False
+images/00484.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00484.jpg,"[""Brinjal""]","[""Potassium Deficiency""]",1,False
+images/00485.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00485.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00486.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00486.jpg,"[""Rahi""]","[""Healthy""]",1,False
+images/00487.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00487.jpg,"[""Garlic""]","[""Healthy""]",1,False
+images/00488.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00488.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00489.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00489.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00490.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00490.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00491.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00491.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00492.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00492.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00493.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00493.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00494.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00494.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00495.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00495.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00496.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00496.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00497.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00497.jpg,"[""Sponge gourd""]","[""Powdery Mildew""]",1,False
+images/00498.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00498.jpg,"[""Mango""]","[""Mealybugs""]",1,False
+images/00499.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00499.jpg,"[""Pea""]","[""Powdery Mildew""]",1,False
+images/00500.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00500.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00501.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00501.jpg,"[""Groundnut""]","[""Healthy""]",1,False
+images/00502.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00502.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00503.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00503.jpg,"[""Gum""]","[""Healthy""]",1,False
+images/00504.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00504.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00505.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00505.jpg,"[""Cotton""]","[""Aphids""]",1,False
+images/00506.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00506.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00507.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00507.jpg,"[""Citrus""]","[""Citrus Psyllid""]",1,False
+images/00508.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00508.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00509.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00509.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00510.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00510.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00511.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00511.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00512.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00512.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00513.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00513.jpg,"[""Banana""]","[""Panama Wilt""]",1,False
+images/00514.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00514.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00515.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00515.jpg,"[""Chickpea""]","[""Botrytis Gray Mold""]",1,False
+images/00516.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00516.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00517.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00517.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00518.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00518.jpg,"[""Banana""]","[""Panama Wilt""]",1,False
+images/00519.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00519.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00520.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00520.jpg,"[""Watermelon""]","[""Healthy""]",1,False
+images/00521.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00521.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00522.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00522.jpg,"[""Rice""]","[""Stem Borer""]",1,False
+images/00523.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00523.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00524.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00524.jpg,"[""Banana""]","[""Sigatoka Leaf Spot""]",1,False
+images/00525.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00525.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00526.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00526.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00527.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00527.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00528.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00528.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00529.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00529.jpg,"[""Banana""]","[""Banana Weevil"", ""Panama Wilt""]",1,False
+images/00530.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00530.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00531.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00531.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00532.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00532.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00533.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00533.jpg,"[""Lemon""]","[""Leaf Miner""]",2,False
+images/00534.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00534.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00535.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00535.jpg,"[""Potato""]","[""Phosphorus Deficiency""]",1,False
+images/00536.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00536.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00537.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00537.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00538.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00538.jpg,"[""Watermelon""]","[""Mosaic Virus""]",1,False
+images/00539.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00539.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00540.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00540.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00541.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00541.jpg,"[""Potato""]","[""Calcium Deficiency""]",1,False
+images/00542.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00542.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00543.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00543.jpg,"[""Papaya""]","[""Nitrogen Deficiency""]",1,False
+images/00544.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00544.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00545.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00545.jpg,"[""Maize""]","[""Downy Mildew""]",1,False
+images/00546.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00546.jpg,"[""Pumpkin""]","[""Powdery Mildew""]",1,False
+images/00547.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00547.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00548.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00548.jpg,"[""Rice""]","[""Brown Spot""]",1,False
+images/00549.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00549.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00550.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00550.jpg,"[""Chickpea""]","[""Dry Root Rot""]",1,False
+images/00551.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00551.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00552.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00552.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00553.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00553.jpg,"[""Groundnut""]","[""Healthy""]",1,False
+images/00554.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00554.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00555.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00555.jpg,"[""Groundnut""]","[""Leaf Miner""]",1,False
+images/00556.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00556.jpg,"[""Banana""]","[""Banana Weevil"", ""Sigatoka Leaf Spot""]",1,False
+images/00557.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00557.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00558.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00558.jpg,"[""Rose""]","[""Thrips""]",1,False
+images/00559.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00559.jpg,"[""Banana""]","[""Healthy""]",1,False
+images/00560.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00560.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00561.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00561.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00562.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00562.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00563.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00563.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00564.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00564.jpg,"[""Citrus""]","[""Citrus Psyllid""]",1,False
+images/00565.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00565.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00566.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00566.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00567.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00567.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00568.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00568.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00569.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00569.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00570.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00570.jpg,"[""Sorghum""]","[""Grain Mold"", ""Stem Borer""]",1,False
+images/00571.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00571.jpg,"[""Pearl millet""]","[""Healthy""]",1,False
+images/00572.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00572.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00573.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00573.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00574.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00574.jpg,"[""Bottle gourd""]","[""Mosaic Virus""]",1,False
+images/00575.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00575.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00576.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00576.jpg,"[""Guava""]","[""Fruit Fly""]",1,False
+images/00577.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00577.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00578.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00578.jpg,"[""Groundnut""]","[""Leaf Miner""]",1,False
+images/00579.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00579.jpg,"[""Brinjal""]","[""Mites"", ""Phomopsis Blight"", ""Wilt""]",2,False
+images/00580.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00580.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00581.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00581.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00582.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00582.jpg,"[""Canola""]","[""Healthy""]",1,False
+images/00583.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00583.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00584.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00584.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00585.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00585.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00586.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00586.jpg,"[""Arhar""]","[""Healthy""]",1,False
+images/00587.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00587.jpg,"[""Citrus""]","[""Leaf Miner"", ""Nitrogen Deficiency""]",1,False
+images/00588.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00588.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00589.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00589.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00590.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00590.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00591.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00591.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00592.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00592.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00593.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00593.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00594.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00594.jpg,"[""Kidney bean""]","[""Healthy""]",1,False
+images/00595.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00595.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00596.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00596.jpg,"[""Chickpea""]","[""Fusarium Wilt""]",1,False
+images/00597.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00597.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00598.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00598.jpg,"[""Brinjal""]","[""Phomopsis Blight""]",1,False
+images/00599.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00599.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00600.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00600.jpg,"[""Banana""]","[""Banana Weevil""]",1,False
+images/00601.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00601.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00602.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00602.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00603.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00603.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00604.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00604.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00605.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00605.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00606.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00606.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00607.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00607.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00608.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00608.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00609.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00609.jpg,"[""Chili""]","[""Thrips""]",1,False
+images/00610.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00610.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00611.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00611.jpg,"[""Carrot""]","[""Healthy""]",1,False
+images/00612.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00612.jpg,"[""Banana""]","[""Healthy""]",1,False
+images/00613.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00613.jpg,"[""Potato""]","[""Aphids"", ""Potassium Deficiency""]",1,False
+images/00614.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00614.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00615.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00615.jpg,"[""Chilli""]","[""Anthracnose""]",1,False
+images/00616.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00616.jpg,"[""Papaya""]","[""Papaya Mealybug""]",1,False
+images/00617.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00617.jpg,"[""Garlic""]","[""Healthy""]",1,False
+images/00618.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00618.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00619.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00619.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00620.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00620.jpg,"[""Arhar""]","[""Healthy""]",1,False
+images/00621.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00621.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00622.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00622.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00623.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00623.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00624.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00624.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00625.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00625.jpg,"[""Barley""]","[""Smut""]",1,False
+images/00626.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00626.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00627.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00627.jpg,"[""Groundnut""]","[""Healthy""]",1,False
+images/00628.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00628.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00629.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00629.jpg,"[""Guava""]","[""Rust""]",1,False
+images/00630.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00630.jpg,"[""Lemon""]","[""Healthy""]",1,False
+images/00631.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00631.jpg,"[""Moong""]","[""Cercospora Leaf Spot""]",1,False
+images/00632.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00632.jpg,"[""Cauliflower""]","[""Black Rot""]",1,False
+images/00633.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00633.jpg,"[""Tomato""]","[""Leaf Curl Virus"", ""Whiteflies""]",1,False
+images/00634.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00634.jpg,"[""Garlic""]","[""Thrips""]",1,False
+images/00635.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00635.jpg,"[""Maize""]","[""Banded Leaf and Sheath Blight""]",1,False
+images/00636.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00636.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00637.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00637.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00638.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00638.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00639.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00639.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00640.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00640.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00641.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00641.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00642.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00642.jpg,"[""Pumpkin""]","[""Nitrogen Deficiency""]",1,False
+images/00643.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00643.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00644.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00644.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00645.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00645.jpg,"[""Banana""]","[""Panama Wilt""]",1,False
+images/00646.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00646.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00647.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00647.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00648.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00648.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00649.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00649.jpg,"[""Brinjal""]","[""Phomopsis Blight""]",1,False
+images/00650.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00650.jpg,"[""Tomato""]","[""Early Blight"", ""Thrips""]",1,False
+images/00651.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00651.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00652.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00652.jpg,"[""Bean""]","[""Powdery Mildew""]",1,False
+images/00653.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00653.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00654.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00654.jpg,"[""Paddy""]","[""Stem Borer""]",1,False
+images/00655.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00655.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00656.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00656.jpg,"[""Rice""]","[""Rice Bug"", ""Sheath Blight""]",1,False
+images/00657.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00657.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus"", ""Whiteflies""]",1,False
+images/00658.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00658.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00659.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00659.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00660.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00660.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00661.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00661.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00662.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00662.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00663.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00663.jpg,"[""Pumpkin""]","[""Cucumber Beetle""]",1,False
+images/00664.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00664.jpg,"[""Brinjal""]","[""Phomopsis Blight"", ""Shoot and Fruit Borer"", ""Wilt""]",2,False
+images/00665.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00665.jpg,"[""Pea""]","[""Rust""]",1,False
+images/00666.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00666.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00667.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00667.jpg,"[""Arhar""]","[""Healthy""]",1,False
+images/00668.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00668.jpg,"[""Rice""]","[""Rice Bug""]",1,False
+images/00669.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00669.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00670.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00670.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00671.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00671.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00672.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00672.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00673.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00673.jpg,"[""Tomato""]","[""Leaf Curl Virus"", ""Nitrogen Deficiency""]",1,False
+images/00674.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00674.jpg,"[""Tomato""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00675.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00675.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00676.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00676.jpg,"[""Radish""]","[""Healthy""]",1,False
+images/00677.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00677.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00678.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00678.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00679.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00679.jpg,"[""Ridge gourd""]","[""Red Pumpkin Beetle""]",1,False
+images/00680.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00680.jpg,"[""Guava""]","[""Phosphorus Deficiency""]",1,False
+images/00681.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00681.jpg,"[""Chilli""]","[""Nitrogen Deficiency""]",1,False
+images/00682.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00682.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00683.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00683.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00684.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00684.jpg,"[""Guava""]","[""Mealybugs""]",1,False
+images/00685.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00685.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00686.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00686.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00687.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00687.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00688.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00688.jpg,"[""Bean""]","[""Root Rot""]",1,False
+images/00689.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00689.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00690.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00690.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00691.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00691.jpg,"[""Mustard""]","[""Aphids"", ""Nitrogen Deficiency""]",1,False
+images/00692.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00692.jpg,"[""Chickpea"", ""Red gram""]","[""Botrytis Gray Mold"", ""Healthy""]",2,True
+images/00693.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00693.jpg,"[""Groundnut""]","[""Leaf Miner""]",1,False
+images/00694.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00694.jpg,"[""Canola""]","[""Aphids""]",1,False
+images/00695.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00695.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00696.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00696.jpg,"[""Bitter gourd"", ""Ridge gourd""]","[""Mosaic Virus"", ""Whiteflies""]",2,True
+images/00697.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00697.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00698.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00698.jpg,"[""Pumpkin""]","[""Aphids"", ""Mosaic Virus"", ""Powdery Mildew""]",2,False
+images/00699.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00699.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00700.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00700.jpg,"[""Pumpkin""]","[""Cucumber Beetle""]",1,False
+images/00701.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00701.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00702.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00702.jpg,"[""Banana""]","[""Calcium Deficiency""]",1,False
+images/00703.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00703.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00704.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00704.jpg,"[""Brinjal""]","[""Mites"", ""Wilt""]",1,False
+images/00705.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00705.jpg,"[""Bitter gourd""]","[""Aphids"", ""Powdery Mildew""]",1,False
+images/00706.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00706.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00707.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00707.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00708.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00708.jpg,"[""Gram""]","[""Whiteflies""]",1,False
+images/00709.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00709.jpg,"[""Papaya""]","[""Powdery Mildew""]",1,False
+images/00710.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00710.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus"", ""Whiteflies""]",2,False
+images/00711.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00711.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00712.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00712.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00713.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00713.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00714.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00714.jpg,"[""Papaya""]","[""Fruit Fly"", ""Papaya Mealybug"", ""Papaya Ring Spot Virus""]",1,False
+images/00715.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00715.jpg,"[""Cowpea""]","[""Healthy""]",1,False
+images/00716.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00716.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00717.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00717.jpg,"[""Kidney bean""]","[""Aphids""]",1,False
+images/00718.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00718.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00719.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00719.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00720.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00720.jpg,"[""Bean""]","[""Healthy""]",1,False
+images/00721.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00721.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00722.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00722.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00723.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00723.jpg,"[""Papaya""]","[""Powdery Mildew""]",1,False
+images/00724.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00724.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00725.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00725.jpg,"[""Cowpea""]","[""Healthy""]",1,False
+images/00726.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00726.jpg,"[""Coriander""]","[""Powdery Mildew""]",1,False
+images/00727.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00727.jpg,"[""Potato""]","[""Calcium Deficiency""]",1,False
+images/00728.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00728.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00729.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00729.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00730.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00730.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00731.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00731.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00732.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00732.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00733.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00733.jpg,"[""Brinjal""]","[""Healthy""]",1,False
+images/00734.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00734.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00735.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00735.jpg,"[""Coriander""]","[""Healthy""]",1,False
+images/00736.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00736.jpg,"[""Bhindi""]","[""Healthy""]",1,False
+images/00737.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00737.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00738.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00738.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00739.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00739.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00740.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00740.jpg,"[""Arhar""]","[""Sterility Mosaic""]",1,False
+images/00741.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00741.jpg,"[""Tomato""]","[""Fruit Borer"", ""Leaf Curl Virus""]",1,False
+images/00742.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00742.jpg,"[""Brinjal""]","[""Phomopsis Blight""]",1,False
+images/00743.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00743.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00744.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00744.jpg,"[""Tomato""]","[""Leaf Curl Virus"", ""Whiteflies""]",1,False
+images/00745.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00745.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00746.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00746.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00747.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00747.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00748.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00748.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00749.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00749.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00750.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00750.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00751.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00751.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00752.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00752.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00753.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00753.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00754.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00754.jpg,"[""Cauliflower""]","[""Black Rot""]",1,False
+images/00755.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00755.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00756.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00756.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00757.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00757.jpg,"[""Tomato""]","[""Leaf Miner""]",1,False
+images/00758.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00758.jpg,"[""Mango""]","[""Mealybugs"", ""Powdery Mildew""]",1,False
+images/00759.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00759.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00760.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00760.jpg,"[""Pepper""]","[""Healthy""]",1,False
+images/00761.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00761.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00762.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00762.jpg,"[""Peas""]","[""Healthy""]",1,False
+images/00763.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00763.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00764.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00764.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00765.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00765.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00766.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00766.jpg,"[""Chilli""]","[""Mites"", ""Thrips""]",2,False
+images/00767.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00767.jpg,"[""Mango""]","[""Mealybugs""]",1,False
+images/00768.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00768.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00769.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00769.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00770.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00770.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00771.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00771.jpg,"[""Peas""]","[""Healthy""]",1,False
+images/00772.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00772.jpg,"[""Potato""]","[""Phosphorus Deficiency""]",1,False
+images/00773.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00773.jpg,"[""Guava""]","[""Healthy""]",1,False
+images/00774.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00774.jpg,"[""Arhar""]","[""Healthy""]",1,False
+images/00775.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00775.jpg,"[""Bean"", ""Kidney bean""]","[""Healthy""]",2,True
+images/00776.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00776.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00777.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00777.jpg,"[""Cotton""]","[""Jassids""]",1,False
+images/00778.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00778.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00779.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00779.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00780.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00780.jpg,"[""Green gram""]","[""Healthy""]",1,False
+images/00781.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00781.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00782.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00782.jpg,"[""Papaya""]","[""Powdery Mildew""]",1,False
+images/00783.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00783.jpg,"[""Gram""]","[""Powdery Mildew""]",1,False
+images/00784.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00784.jpg,"[""Groundnut""]","[""Collar Rot""]",1,False
+images/00785.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00785.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00786.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00786.jpg,"[""Ridge gourd""]","[""Aphids""]",1,False
+images/00787.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00787.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00788.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00788.jpg,"[""Bean""]","[""Leaf Miner""]",1,False
+images/00789.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00789.jpg,"[""Potato""]","[""Bacterial Wilt""]",1,False
+images/00790.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00790.jpg,"[""Maize""]","[""Stem Borer""]",1,False
+images/00791.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00791.jpg,"[""Potato""]","[""Aphids"", ""Bacterial Wilt""]",2,False
+images/00792.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00792.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00793.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00793.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00794.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00794.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00795.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00795.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00796.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00796.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00797.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00797.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00798.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00798.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00799.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00799.jpg,"[""Maize""]","[""Healthy"", ""Nitrogen Deficiency""]",2,False
+images/00800.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00800.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00801.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00801.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00802.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00802.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00803.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00803.jpg,"[""Papaya""]","[""Healthy""]",1,False
+images/00804.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00804.jpg,"[""Pumpkin""]","[""Mosaic Virus""]",1,False
+images/00805.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00805.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00806.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00806.jpg,"[""Maize""]","[""Downy Mildew"", ""Fall Armyworm""]",1,False
+images/00807.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00807.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00808.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00808.jpg,"[""Cowpea""]","[""Healthy""]",1,False
+images/00809.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00809.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00810.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00810.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00811.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00811.jpg,"[""Rice"", ""Wheat""]","[""Healthy"", ""Nitrogen Deficiency""]",2,True
+images/00812.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00812.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00813.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00813.jpg,"[""Citrus""]","[""Citrus Psyllid""]",1,False
+images/00814.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00814.jpg,"[""Tomato""]","[""Late Blight""]",1,False
+images/00815.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00815.jpg,"[""Bean"", ""Cowpea""]","[""Leaf Hopper"", ""Powdery Mildew""]",2,True
+images/00816.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00816.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00817.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00817.jpg,"[""Lemongrass""]","[""Healthy""]",1,False
+images/00818.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00818.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00819.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00819.jpg,"[""Cauliflower""]","[""Boron Deficiency""]",1,False
+images/00820.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00820.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00821.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00821.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00822.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00822.jpg,"[""Chickpea""]","[""Ascochyta Blight""]",1,False
+images/00823.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00823.jpg,"[""Tomato""]","[""Leaf Miner""]",1,False
+images/00824.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00824.jpg,"[""Guava""]","[""Rust""]",1,False
+images/00825.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00825.jpg,"[""Tobacco""]","[""Tobacco Caterpillar""]",1,False
+images/00826.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00826.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00827.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00827.jpg,"[""Guava""]","[""Anthracnose"", ""Fruit Fly""]",1,False
+images/00828.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00828.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00829.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00829.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00830.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00830.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00831.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00831.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00832.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00832.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00833.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00833.jpg,"[""Chilli""]","[""Anthracnose"", ""Leaf Curl Virus"", ""Thrips""]",2,False
+images/00834.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00834.jpg,"[""Guava""]","[""Anthracnose"", ""Fruit Fly"", ""Phosphorus Deficiency""]",2,False
+images/00835.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00835.jpg,"[""Potato""]","[""Magnesium Deficiency""]",1,False
+images/00836.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00836.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00837.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00837.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00838.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00838.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00839.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00839.jpg,"[""Chickpea""]","[""Healthy""]",1,False
+images/00840.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00840.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",1,False
+images/00841.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00841.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00842.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00842.jpg,"[""Potato""]","[""Early Blight""]",1,False
+images/00843.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00843.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00844.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00844.jpg,"[""Guava""]","[""Bark Eating Caterpillar""]",1,False
+images/00845.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00845.jpg,"[""Mango""]","[""Mango Hopper""]",1,False
+images/00846.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00846.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00847.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00847.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00848.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00848.jpg,"[""Mustard""]","[""White Rust""]",1,False
+images/00849.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00849.jpg,"[""Tomato""]","[""Whiteflies""]",1,False
+images/00850.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00850.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00851.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00851.jpg,"[""Bottle gourd"", ""Brinjal""]","[""Red Pumpkin Beetle"", ""Shoot and Fruit Borer""]",2,True
+images/00852.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00852.jpg,"[""Brinjal""]","[""Mites"", ""Phomopsis Blight""]",1,False
+images/00853.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00853.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00854.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00854.jpg,"[""Banana""]","[""Sigatoka Leaf Spot""]",1,False
+images/00855.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00855.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00856.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00856.jpg,"[""Guava""]","[""Healthy""]",1,False
+images/00857.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00857.jpg,"[""Maize""]","[""Nitrogen Deficiency""]",1,False
+images/00858.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00858.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00859.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00859.jpg,"[""Brinjal""]","[""Phomopsis Blight""]",1,False
+images/00860.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00860.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00861.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00861.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00862.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00862.jpg,"[""Chilli""]","[""Healthy""]",1,False
+images/00863.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00863.jpg,"[""Pomegranate""]","[""Healthy""]",1,False
+images/00864.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00864.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00865.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00865.jpg,"[""Bean""]","[""Mosaic Virus""]",1,False
+images/00866.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00866.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00867.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00867.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00868.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00868.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00869.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00869.jpg,"[""Rose""]","[""Spider Mites"", ""Thrips""]",1,False
+images/00870.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00870.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00871.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00871.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00872.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00872.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00873.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00873.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00874.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00874.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00875.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00875.jpg,"[""Mango""]","[""Anthracnose"", ""Mango Hopper""]",1,False
+images/00876.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00876.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00877.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00877.jpg,"[""Mustard""]","[""Alternaria Blight""]",1,False
+images/00878.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00878.jpg,"[""Soybean""]","[""Healthy""]",1,False
+images/00879.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00879.jpg,"[""Tomato""]","[""Leaf Miner""]",1,False
+images/00880.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00880.jpg,"[""Maize""]","[""Nitrogen Deficiency""]",1,False
+images/00881.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00881.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00882.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00882.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00883.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00883.jpg,"[""Bottle gourd""]","[""Aphids"", ""Mosaic Virus""]",1,False
+images/00884.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00884.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00885.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00885.jpg,"[""Cowpea""]","[""Aphids""]",1,False
+images/00886.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00886.jpg,"[""Maize""]","[""Fall Armyworm"", ""Phosphorus Deficiency""]",1,False
+images/00887.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00887.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00888.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00888.jpg,"[""Chilli""]","[""Mites"", ""Thrips""]",2,False
+images/00889.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00889.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00890.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00890.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00891.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00891.jpg,"[""Tobacco""]","[""Tobacco Mosaic Virus""]",1,False
+images/00892.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00892.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00893.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00893.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00894.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00894.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00895.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00895.jpg,"[""Bitter gourd""]","[""Healthy""]",1,False
+images/00896.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00896.jpg,"[""Potato""]","[""Cutworms""]",1,False
+images/00897.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00897.jpg,"[""Cabbage""]","[""Diamondback Moth""]",1,False
+images/00898.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00898.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00899.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00899.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00900.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00900.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00901.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00901.jpg,"[""Mustard""]","[""Alternaria Blight""]",1,False
+images/00902.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00902.jpg,"[""Mango""]","[""Mealybugs""]",2,False
+images/00903.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00903.jpg,"[""Pigeon Pea""]","[""Phytophthora Blight""]",1,False
+images/00904.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00904.jpg,"[""Brinjal""]","[""Shoot and Fruit Borer""]",2,False
+images/00905.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00905.jpg,"[""Paddy""]","[""Blast""]",1,False
+images/00906.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00906.jpg,"[""Cucumber""]","[""Mosaic Virus"", ""Powdery Mildew""]",1,False
+images/00907.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00907.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00908.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00908.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00909.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00909.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00910.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00910.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00911.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00911.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00912.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00912.jpg,"[""Banana""]","[""Banana Aphid""]",1,False
+images/00913.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00913.jpg,"[""Paddy""]","[""Healthy""]",1,False
+images/00914.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00914.jpg,"[""Tobacco""]","[""Healthy""]",1,False
+images/00915.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00915.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00916.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00916.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00917.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00917.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Thrips""]",1,False
+images/00918.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00918.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00919.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00919.jpg,"[""Rose""]","[""Thrips""]",1,False
+images/00920.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00920.jpg,"[""Potato""]","[""Common Scab""]",1,False
+images/00921.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00921.jpg,"[""Tomato""]","[""Leaf Miner""]",1,False
+images/00922.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00922.jpg,"[""Bean""]","[""Pod Borer""]",1,False
+images/00923.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00923.jpg,"[""Bhindi""]","[""Shoot and Fruit Borer""]",1,False
+images/00924.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00924.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00925.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00925.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00926.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00926.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00927.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00927.jpg,"[""Citrus""]","[""Healthy""]",1,False
+images/00928.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00928.jpg,"[""Garlic""]","[""Thrips""]",1,False
+images/00929.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00929.jpg,"[""Bottle gourd""]","[""Healthy""]",1,False
+images/00930.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00930.jpg,"[""Maize""]","[""Fall Armyworm"", ""Stem Borer""]",1,False
+images/00931.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00931.jpg,"[""Peas""]","[""Healthy""]",1,False
+images/00932.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00932.jpg,"[""Chili""]","[""Mosaic Virus"", ""Whiteflies""]",1,False
+images/00933.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00933.jpg,"[""Paddy""]","[""Blast""]",1,False
+images/00934.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00934.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00935.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00935.jpg,"[""Cauliflower""]","[""Healthy""]",1,False
+images/00936.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00936.jpg,"[""Chilli""]","[""Mites""]",1,False
+images/00937.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00937.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00938.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00938.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00939.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00939.jpg,"[""Jamun""]","[""Aphids"", ""Leaf Spot""]",1,False
+images/00940.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00940.jpg,"[""Cabbage""]","[""Nitrogen Deficiency""]",1,False
+images/00941.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00941.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00942.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00942.jpg,"[""Bhindi""]","[""Jassids""]",1,False
+images/00943.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00943.jpg,"[""Mango""]","[""Powdery Mildew""]",1,False
+images/00944.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00944.jpg,"[""Chilli""]","[""Nitrogen Deficiency""]",1,False
+images/00945.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00945.jpg,"[""Maize""]","[""Fall Armyworm"", ""Stem Borer""]",2,False
+images/00946.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00946.jpg,"[""Onion""]","[""Healthy""]",1,False
+images/00947.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00947.jpg,"[""Capsicum""]","[""Healthy""]",1,False
+images/00948.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00948.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00949.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00949.jpg,"[""Brinjal""]","[""Wilt""]",1,False
+images/00950.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00950.jpg,"[""Papaya""]","[""Papaya Mealybug""]",1,False
+images/00951.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00951.jpg,"[""Rose""]","[""Healthy""]",1,False
+images/00952.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00952.jpg,"[""Guava""]","[""Rust""]",1,False
+images/00953.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00953.jpg,"[""Banana""]","[""Healthy""]",1,False
+images/00954.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00954.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00955.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00955.jpg,"[""Wheat""]","[""Healthy""]",1,False
+images/00956.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00956.jpg,"[""Maize""]","[""Fall Armyworm""]",1,False
+images/00957.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00957.jpg,"[""Arhar""]","[""Pod Borer""]",1,False
+images/00958.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00958.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00959.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00959.jpg,"[""Potato""]","[""Healthy""]",1,False
+images/00960.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00960.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00961.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00961.jpg,"[""Citrus""]","[""Citrus Canker"", ""Citrus Psyllid""]",1,False
+images/00962.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00962.jpg,"[""Rice""]","[""Healthy""]",1,False
+images/00963.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00963.jpg,"[""Potato""]","[""Late Blight""]",1,False
+images/00964.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00964.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00965.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00965.jpg,"[""Brinjal""]","[""Phomopsis Blight""]",1,False
+images/00966.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00966.jpg,"[""Potato""]","[""Aphids""]",1,False
+images/00967.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00967.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00968.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00968.jpg,"[""Brinjal""]","[""Mites""]",1,False
+images/00969.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00969.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00970.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00970.jpg,"[""Banana""]","[""Sigatoka Leaf Spot""]",1,False
+images/00971.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00971.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00972.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00972.jpg,"[""Mustard""]","[""Healthy""]",1,False
+images/00973.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00973.jpg,"[""Tomato""]","[""Leaf Curl Virus""]",1,False
+images/00974.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00974.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00975.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00975.jpg,"[""Tomato""]","[""Healthy""]",1,False
+images/00976.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00976.jpg,"[""Papaya""]","[""Papaya Ring Spot Virus""]",1,False
+images/00977.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00977.jpg,"[""Cauliflower""]","[""Black Rot""]",1,False
+images/00978.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00978.jpg,"[""Papaya""]","[""Papaya Mealybug""]",1,False
+images/00979.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00979.jpg,"[""Cowpea""]","[""Mosaic Virus""]",1,False
+images/00980.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00980.jpg,"[""Mango""]","[""Anthracnose""]",1,False
+images/00981.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00981.jpg,"[""Mango""]","[""Healthy""]",1,False
+images/00982.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00982.jpg,"[""Chilli""]","[""Leaf Curl Virus""]",1,False
+images/00983.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00983.jpg,"[""Maize""]","[""Healthy""]",1,False
+images/00984.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00984.jpg,"[""Chilli""]","[""Thrips""]",1,False
+images/00985.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00985.jpg,"[""Onion""]","[""Thrips""]",1,False
+images/00986.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00986.jpg,"[""Groundnut""]","[""Leaf Spot""]",1,False
+images/00987.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00987.jpg,"[""Rice""]","[""Blast"", ""Thrips""]",1,False
+images/00988.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00988.jpg,"[""Chilli""]","[""Leaf Curl Virus"", ""Mites""]",2,False
+images/00989.jpg,E:\mi\CropWise_Full_Working_Project\CropWise_Full_Project\backend\ml\disease\dataset\image_dataset\images\00989.jpg,"[""Ridge gourd""]","[""Mosaic Virus""]",1,False

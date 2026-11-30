@@ -1,15 +1,15 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Activity, Sprout, CloudSun, FlaskConical, Leaf, ShoppingBasket, Mic, MicOff, Camera, Upload, RefreshCw, Save, Languages, Menu, X, Wind, Droplets, Thermometer, AlertTriangle, CheckCircle2, Volume2, Search } from "lucide-react";
+import { Activity, Sprout, CloudSun, FlaskConical, Leaf, ShoppingBasket, Mic, MicOff, Camera, Upload, RefreshCw, Save, Languages, Menu, X, Wind, Droplets, Thermometer, AlertTriangle, CheckCircle2, Volume2, Search, Building2, MapPin, Pencil, Trash2, Plus } from "lucide-react";
 import "./styles.css";
 
-const API = (import.meta.env.VITE_API_BASE_URL || "http://localhost:5000").replace(/\/+$/, "");
+const API=(import.meta.env.VITE_API_BASE_URL||"http://127.0.0.1:5000").replace(/\/+$/,"");
 const translations = {
- en:{dashboard:"Dashboard",advisor:"Crop Advisor",disease:"Disease Check",market:"Mandi Prices",library:"Crop Library",reports:"Saved Reports",welcome:"Grow smarter with CropWise",subtitle:"Practical farm insights for better decisions.",weather:"Local weather",recommend:"Crop recommendations",soil:"Soil & field inputs",analyze:"Find suitable crops",save:"Save report",refresh:"Refresh",language:"ಕನ್ನಡ",assistant:"Voice assistant",assistantHint:"Ask about weather, crops, soil, or market prices.",listening:"Listening…",speak:"Speak",stop:"Stop",temperature:"Temperature",humidity:"Humidity",rain:"Rainfall",wind:"Wind",ph:"Soil pH",nitrogen:"Nitrogen (N)",phosphorus:"Phosphorus (P)",potassium:"Potassium (K)",rainfall:"Expected rainfall (mm)",empty:"Enter your field values and run the advisor.",diseaseTitle:"Check a leaf photo",diseaseHint:"Use your camera or upload a clear leaf photo. Diagnosis needs a configured AI model.",choose:"Choose photo",analyzeImage:"Analyze image",marketTitle:"Official mandi prices",marketHint:"Search official data.gov.in records. Configure a valid API key and resource ID on the backend for live data.",commodity:"Commodity",state:"State",district:"District (optional)",search:"Search prices",libraryTitle:"Crop library",reportsTitle:"Saved reports",noReports:"No reports saved yet.",loading:"Loading…",backendError:"Cannot connect to backend",backendHelp:"Check Flask is running on port 5000 and frontend/.env points to it.",assistantReady:"Voice assistant ready",assistantUnsupported:"Speech recognition is not supported in this browser. Try Chrome or Edge.",disclaimer:"Guidance only; confirm decisions with your local agriculture extension office.",place:"Place / village",soilType:"Soil type",acres:"Farm area (acres)",irrigationType:"Irrigation type",soilResources:"Government soil testing & soil health resources",soilPortal:"Soil Health Card portal — soil test results and nutrient recommendations",labPortal:"Karnataka Agriculture Department — soil and agricultural laboratories",marketSources:"Official Karnataka and Government of India price sources",rems:"Karnataka ReMS — agriculture market price information",enam:"e-NAM / AGMARKNET price dashboard",openData:"Karnataka Open Government Data — daily mandi price dataset",reportTitle:"CropWise Farm Report",farmDetails:"Farm & soil details",recommendationsTitle:"Crop recommendations",marketRecords:"Market records",additionalGuidance:"Additional guidance",printPdf:"Print / Save PDF"},
- kn:{dashboard:"ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",advisor:"ಬೆಳೆ ಸಲಹೆ",disease:"ರೋಗ ಪರಿಶೀಲನೆ",market:"ಮಾರುಕಟ್ಟೆ ಬೆಲೆ",library:"ಬೆಳೆ ಗ್ರಂಥಾಲಯ",reports:"ಉಳಿಸಿದ ವರದಿಗಳು",welcome:"CropWise ಜೊತೆ ಉತ್ತಮ ಕೃಷಿ",subtitle:"ಉತ್ತಮ ನಿರ್ಧಾರಗಳಿಗಾಗಿ ಕೃಷಿ ಮಾಹಿತಿ.",weather:"ಸ್ಥಳೀಯ ಹವಾಮಾನ",recommend:"ಬೆಳೆ ಶಿಫಾರಸುಗಳು",soil:"ಮಣ್ಣು ಮತ್ತು ಹೊಲದ ಮಾಹಿತಿ",analyze:"ಸೂಕ್ತ ಬೆಳೆಗಳನ್ನು ಹುಡುಕಿ",save:"ವರದಿ ಉಳಿಸಿ",refresh:"ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ",language:"English",assistant:"ಧ್ವನಿ ಸಹಾಯಕ",assistantHint:"ಹವಾಮಾನ, ಬೆಳೆ, ಮಣ್ಣು ಅಥವಾ ಮಾರುಕಟ್ಟೆ ಬಗ್ಗೆ ಕೇಳಿ.",listening:"ಕೇಳುತ್ತಿದೆ…",speak:"ಮಾತನಾಡಿ",stop:"ನಿಲ್ಲಿಸಿ",temperature:"ತಾಪಮಾನ",humidity:"ಆರ್ದ್ರತೆ",rain:"ಮಳೆ",wind:"ಗಾಳಿ",ph:"ಮಣ್ಣಿನ pH",nitrogen:"ಸಾರಜನಕ (N)",phosphorus:"ರಂಜಕ (P)",potassium:"ಪೊಟ್ಯಾಸಿಯಂ (K)",rainfall:"ನಿರೀಕ್ಷಿತ ಮಳೆ (ಮಿಮೀ)",empty:"ಹೊಲದ ಮೌಲ್ಯಗಳನ್ನು ನೀಡಿ ಸಲಹೆ ಪಡೆಯಿರಿ.",diseaseTitle:"ಎಲೆಯ ಫೋಟೋ ಪರಿಶೀಲಿಸಿ",diseaseHint:"ಕ್ಯಾಮೆರಾ ಅಥವಾ ಸ್ಪಷ್ಟ ಎಲೆ ಫೋಟೋ ಬಳಸಿ. ರೋಗ ನಿರ್ಣಯಕ್ಕೆ AI ಮಾದರಿ ಅಗತ್ಯ.",choose:"ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ",analyzeImage:"ಚಿತ್ರ ವಿಶ್ಲೇಷಿಸಿ",marketTitle:"ಅಧಿಕೃತ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ",marketHint:"ಲೈವ್ ಮಾಹಿತಿಗೆ data.gov.in API ಕೀ ಮತ್ತು resource ID ಅಗತ್ಯ.",commodity:"ಬೆಳೆ",state:"ರಾಜ್ಯ",district:"ಜಿಲ್ಲೆ (ಐಚ್ಛಿಕ)",search:"ಬೆಲೆ ಹುಡುಕಿ",libraryTitle:"ಬೆಳೆ ಗ್ರಂಥಾಲಯ",reportsTitle:"ಉಳಿಸಿದ ವರದಿಗಳು",noReports:"ಇನ್ನೂ ವರದಿಗಳಿಲ್ಲ.",loading:"ಲೋಡ್ ಆಗುತ್ತಿದೆ…",backendError:"ಬ್ಯಾಕೆಂಡ್ ಸಂಪರ್ಕ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",backendHelp:"Flask port 5000 ನಲ್ಲಿ ಚಾಲನೆಯಲ್ಲಿದೆಯೇ ಮತ್ತು frontend/.env ಸರಿಯಿದೆಯೇ ನೋಡಿ.",assistantReady:"ಧ್ವನಿ ಸಹಾಯಕ ಸಿದ್ಧ",assistantUnsupported:"ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆ ಇಲ್ಲ. Chrome ಅಥವಾ Edge ಪ್ರಯತ್ನಿಸಿ.",disclaimer:"ಇದು ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ; ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ.",place:"ಸ್ಥಳ / ಗ್ರಾಮ",soilType:"ಮಣ್ಣಿನ ಪ್ರಕಾರ",acres:"ಕೃಷಿ ಭೂಮಿ (ಎಕರೆ)",irrigationType:"ನೀರಾವರಿ ಪ್ರಕಾರ",soilResources:"ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮತ್ತು ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸಂಪನ್ಮೂಲಗಳು",soilPortal:"ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪೋರ್ಟಲ್ — ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮತ್ತು ಪೋಷಕಾಂಶ ಸಲಹೆ",labPortal:"ಕರ್ನಾಟಕ ಕೃಷಿ ಇಲಾಖೆ — ಮಣ್ಣು ಮತ್ತು ಕೃಷಿ ಪ್ರಯೋಗಾಲಯಗಳು",marketSources:"ಕರ್ನಾಟಕ ಮತ್ತು ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಮೂಲಗಳು",rems:"ಕರ್ನಾಟಕ ReMS — ಕೃಷಿ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಮಾಹಿತಿ",enam:"e-NAM / AGMARKNET ಬೆಲೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",openData:"ಕರ್ನಾಟಕ ಮುಕ್ತ ಸರ್ಕಾರಿ ಡೇಟಾ — ದೈನಂದಿನ ಮಂಡಿ ಬೆಲೆಗಳು",reportTitle:"CropWise ಕೃಷಿ ವರದಿ",farmDetails:"ಹೊಲ ಮತ್ತು ಮಣ್ಣಿನ ವಿವರಗಳು",recommendationsTitle:"ಬೆಳೆ ಶಿಫಾರಸುಗಳು",marketRecords:"ಮಾರುಕಟ್ಟೆ ದಾಖಲೆಗಳು",additionalGuidance:"ಹೆಚ್ಚುವರಿ ಮಾರ್ಗದರ್ಶನ",printPdf:"ಮುದ್ರಿಸಿ / PDF ಉಳಿಸಿ"}
+ en:{dashboard:"Dashboard",advisor:"Crop Advisor",disease:"Disease Check",market:"Mandi Prices",library:"Crop Library",reports:"Saved Reports",farms:"Farm Management",welcome:"Grow smarter with CropWise",subtitle:"Practical farm insights for better decisions.",weather:"Local weather",recommend:"Crop recommendations",soil:"Soil & field inputs",analyze:"Find suitable crops",save:"Save report",refresh:"Refresh",language:"ಕನ್ನಡ",assistant:"Voice assistant",assistantHint:"Ask about weather, crops, soil, or market prices.",listening:"Listening…",speak:"Speak",stop:"Stop",temperature:"Temperature",humidity:"Humidity",rain:"Rainfall",wind:"Wind",ph:"Soil pH",nitrogen:"Nitrogen (N)",phosphorus:"Phosphorus (P)",potassium:"Potassium (K)",rainfall:"Expected rainfall (mm)",empty:"Enter your field values and run the advisor.",diseaseTitle:"Check a leaf photo",diseaseHint:"Use your camera or upload a clear leaf photo. Diagnosis needs a configured AI model.",choose:"Choose photo",analyzeImage:"Analyze image",marketTitle:"Official mandi prices",marketHint:"Search official data.gov.in records. Configure a valid API key and resource ID on the backend for live data.",commodity:"Commodity",state:"State",district:"District (optional)",search:"Search prices",libraryTitle:"Crop library",reportsTitle:"Saved reports",noReports:"No reports saved yet.",loading:"Loading…",backendError:"Cannot connect to backend",backendHelp:"Check Flask is running on port 5000 and frontend/.env points to it.",assistantReady:"Voice assistant ready",assistantUnsupported:"Speech recognition is not supported in this browser. Try Chrome or Edge.",disclaimer:"Guidance only; confirm decisions with your local agriculture extension office.",place:"Place / village",soilType:"Soil type",acres:"Farm area (acres)",irrigationType:"Irrigation type",soilResources:"Government soil testing & soil health resources",soilPortal:"Soil Health Card portal — soil test results and nutrient recommendations",labPortal:"Karnataka Agriculture Department — soil and agricultural laboratories",marketSources:"Official Karnataka and Government of India price sources",rems:"Karnataka ReMS — agriculture market price information",enam:"e-NAM / AGMARKNET price dashboard",openData:"Karnataka Open Government Data — daily mandi price dataset",reportTitle:"CropWise Farm Report",farmDetails:"Farm & soil details",recommendationsTitle:"Crop recommendations",marketRecords:"Market records",additionalGuidance:"Additional guidance",printPdf:"Print / Save PDF"},
+ kn:{dashboard:"ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",advisor:"ಬೆಳೆ ಸಲಹೆ",disease:"ರೋಗ ಪರಿಶೀಲನೆ",market:"ಮಾರುಕಟ್ಟೆ ಬೆಲೆ",library:"ಬೆಳೆ ಗ್ರಂಥಾಲಯ",reports:"ಉಳಿಸಿದ ವರದಿಗಳು",farms:"ಕೃಷಿ ನಿರ್ವಹಣೆ",welcome:"CropWise ಜೊತೆ ಉತ್ತಮ ಕೃಷಿ",subtitle:"ಉತ್ತಮ ನಿರ್ಧಾರಗಳಿಗಾಗಿ ಕೃಷಿ ಮಾಹಿತಿ.",weather:"ಸ್ಥಳೀಯ ಹವಾಮಾನ",recommend:"ಬೆಳೆ ಶಿಫಾರಸುಗಳು",soil:"ಮಣ್ಣು ಮತ್ತು ಹೊಲದ ಮಾಹಿತಿ",analyze:"ಸೂಕ್ತ ಬೆಳೆಗಳನ್ನು ಹುಡುಕಿ",save:"ವರದಿ ಉಳಿಸಿ",refresh:"ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ",language:"English",assistant:"ಧ್ವನಿ ಸಹಾಯಕ",assistantHint:"ಹವಾಮಾನ, ಬೆಳೆ, ಮಣ್ಣು ಅಥವಾ ಮಾರುಕಟ್ಟೆ ಬಗ್ಗೆ ಕೇಳಿ.",listening:"ಕೇಳುತ್ತಿದೆ…",speak:"ಮಾತನಾಡಿ",stop:"ನಿಲ್ಲಿಸಿ",temperature:"ತಾಪಮಾನ",humidity:"ಆರ್ದ್ರತೆ",rain:"ಮಳೆ",wind:"ಗಾಳಿ",ph:"ಮಣ್ಣಿನ pH",nitrogen:"ಸಾರಜನಕ (N)",phosphorus:"ರಂಜಕ (P)",potassium:"ಪೊಟ್ಯಾಸಿಯಂ (K)",rainfall:"ನಿರೀಕ್ಷಿತ ಮಳೆ (ಮಿಮೀ)",empty:"ಹೊಲದ ಮೌಲ್ಯಗಳನ್ನು ನೀಡಿ ಸಲಹೆ ಪಡೆಯಿರಿ.",diseaseTitle:"ಎಲೆಯ ಫೋಟೋ ಪರಿಶೀಲಿಸಿ",diseaseHint:"ಕ್ಯಾಮೆರಾ ಅಥವಾ ಸ್ಪಷ್ಟ ಎಲೆ ಫೋಟೋ ಬಳಸಿ. ರೋಗ ನಿರ್ಣಯಕ್ಕೆ AI ಮಾದರಿ ಅಗತ್ಯ.",choose:"ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ",analyzeImage:"ಚಿತ್ರ ವಿಶ್ಲೇಷಿಸಿ",marketTitle:"ಅಧಿಕೃತ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ",marketHint:"ಲೈವ್ ಮಾಹಿತಿಗೆ data.gov.in API ಕೀ ಮತ್ತು resource ID ಅಗತ್ಯ.",commodity:"ಬೆಳೆ",state:"ರಾಜ್ಯ",district:"ಜಿಲ್ಲೆ (ಐಚ್ಛಿಕ)",search:"ಬೆಲೆ ಹುಡುಕಿ",libraryTitle:"ಬೆಳೆ ಗ್ರಂಥಾಲಯ",reportsTitle:"ಉಳಿಸಿದ ವರದಿಗಳು",noReports:"ಇನ್ನೂ ವರದಿಗಳಿಲ್ಲ.",loading:"ಲೋಡ್ ಆಗುತ್ತಿದೆ…",backendError:"ಬ್ಯಾಕೆಂಡ್ ಸಂಪರ್ಕ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",backendHelp:"Flask port 5000 ನಲ್ಲಿ ಚಾಲನೆಯಲ್ಲಿದೆಯೇ ಮತ್ತು frontend/.env ಸರಿಯಿದೆಯೇ ನೋಡಿ.",assistantReady:"ಧ್ವನಿ ಸಹಾಯಕ ಸಿದ್ಧ",assistantUnsupported:"ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆ ಇಲ್ಲ. Chrome ಅಥವಾ Edge ಪ್ರಯತ್ನಿಸಿ.",disclaimer:"ಇದು ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ; ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ.",place:"ಸ್ಥಳ / ಗ್ರಾಮ",soilType:"ಮಣ್ಣಿನ ಪ್ರಕಾರ",acres:"ಕೃಷಿ ಭೂಮಿ (ಎಕರೆ)",irrigationType:"ನೀರಾವರಿ ಪ್ರಕಾರ",soilResources:"ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮತ್ತು ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸಂಪನ್ಮೂಲಗಳು",soilPortal:"ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪೋರ್ಟಲ್ — ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮತ್ತು ಪೋಷಕಾಂಶ ಸಲಹೆ",labPortal:"ಕರ್ನಾಟಕ ಕೃಷಿ ಇಲಾಖೆ — ಮಣ್ಣು ಮತ್ತು ಕೃಷಿ ಪ್ರಯೋಗಾಲಯಗಳು",marketSources:"ಕರ್ನಾಟಕ ಮತ್ತು ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಮೂಲಗಳು",rems:"ಕರ್ನಾಟಕ ReMS — ಕೃಷಿ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಮಾಹಿತಿ",enam:"e-NAM / AGMARKNET ಬೆಲೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",openData:"ಕರ್ನಾಟಕ ಮುಕ್ತ ಸರ್ಕಾರಿ ಡೇಟಾ — ದೈನಂದಿನ ಮಂಡಿ ಬೆಲೆಗಳು",reportTitle:"CropWise ಕೃಷಿ ವರದಿ",farmDetails:"ಹೊಲ ಮತ್ತು ಮಣ್ಣಿನ ವಿವರಗಳು",recommendationsTitle:"ಬೆಳೆ ಶಿಫಾರಸುಗಳು",marketRecords:"ಮಾರುಕಟ್ಟೆ ದಾಖಲೆಗಳು",additionalGuidance:"ಹೆಚ್ಚುವರಿ ಮಾರ್ಗದರ್ಶನ",printPdf:"ಮುದ್ರಿಸಿ / PDF ಉಳಿಸಿ"}
 };
 const nav = [
- ["dashboard","Dashboard",Activity],["advisor","Crop Advisor",Sprout],["disease","Disease Check",Camera],["market","Mandi Prices",ShoppingBasket],["library","Crop Library",Leaf],["reports","Saved Reports",Save]
+ ["dashboard","Dashboard",Activity],["farms","Farm Management",Building2],["advisor","Crop Advisor",Sprout],["disease","Disease Check",Camera],["market","Mandi Prices",ShoppingBasket],["library","Crop Library",Leaf],["reports","Saved Reports",Save]
 ];
 function ReportDetails({details,lang="en"}){
  let data=null;try{data=JSON.parse(details)}catch{}
@@ -54,22 +54,99 @@ function printableReportHtml(report, lang){
 
 function App(){
  const [lang,setLang]=useState("en"), [page,setPage]=useState("dashboard"), [weather,setWeather]=useState(null), [weatherError,setWeatherError]=useState(""), [backendError,setBackendError]=useState(""), [loadingWeather,setLoadingWeather]=useState(false);
+ const [token,setToken]=useState(()=>localStorage.getItem("cropwise_token")||"");
+ const [authMode,setAuthMode]=useState("login");
+ const [authForm,setAuthForm]=useState({name:"",email:"",password:""});
+ const [authError,setAuthError]=useState("");
+ const [authBusy,setAuthBusy]=useState(false);
  const [coords,setCoords]=useState({lat:null,lon:null,source:"not-set"}), [locationMessage,setLocationMessage]=useState("Use My Location to fetch weather for your current coordinates.");
  const [form,setForm]=useState({place:"",soilType:"Black soil",acres:1,irrigationType:"Rain-fed",ph:6.5,nitrogen:70,phosphorus:45,potassium:40,rainfall:120,temperature:25}), [recommendations,setRecommendations]=useState([]), [recommendError,setRecommendError]=useState(""), [busy,setBusy]=useState(false);
  const [image,setImage]=useState(null),[disease,setDisease]=useState(null),[diseaseError,setDiseaseError]=useState(""),[cameraOpen,setCameraOpen]=useState(false),[cameraError,setCameraError]=useState("");
  const videoRef=useRef(null), canvasRef=useRef(null), cameraStreamRef=useRef(null), uploadRef=useRef(null);
  const [marketForm,setMarketForm]=useState({commodity:"Tomato",state:"Karnataka",district:""}),[market,setMarket]=useState(null),[marketError,setMarketError]=useState("");
  const [crops,setCrops]=useState([]),[reports,setReports]=useState([]),[reportError,setReportError]=useState("");
+ const [farms,setFarms]=useState([]),[activeFarmId,setActiveFarmId]=useState(()=>localStorage.getItem("cropwise_active_farm")||"");
+ const [farmForm,setFarmForm]=useState({farm_name:"",location:"",state:"Karnataka",district:"",acres:"",latitude:"",longitude:"",soil_type:"Black soil",irrigation_type:"Rain-fed"});
+ const [farmError,setFarmError]=useState(""),[farmMessage,setFarmMessage]=useState(""),[farmBusy,setFarmBusy]=useState(false),[editingFarmId,setEditingFarmId]=useState(null);
  const [voiceText,setVoiceText]=useState(""),[listening,setListening]=useState(false),[voiceMessage,setVoiceMessage]=useState("");
  const t=translations[lang];
  const api=useCallback(async(path,options={})=>{
-   let res;
-   try{res=await fetch(`${API}${path}`,options)}catch(e){throw new Error(`Cannot reach ${API}. Check backend and frontend/.env. ${e.message}`)}
-   let data;try{data=await res.json()}catch{throw new Error(`Server returned non-JSON response (${res.status}).`)}
-   if(!res.ok)throw new Error(data.error||data.message||`Request failed (${res.status})`);
-   return data;
- },[]);
- const loadWeather=useCallback(async(nextCoords=coords)=>{setLoadingWeather(true);setWeatherError("");setBackendError("");try{const q=nextCoords.lat!=null&&nextCoords.lon!=null?`?lat=${encodeURIComponent(nextCoords.lat)}&lon=${encodeURIComponent(nextCoords.lon)}`:"";const d=await api(`/api/weather${q}`);setWeather(d.data)}catch(e){setWeatherError(e.message);setBackendError(e.message)}finally{setLoadingWeather(false)}},[api,coords]);
+  let res;
+  const headers={...(options.headers||{})};
+  if(token)headers.Authorization=`Bearer ${token}`;
+  try{
+    res=await fetch(`${API}${path}`,{...options,headers});
+  }catch(e){
+    throw new Error(`Cannot reach ${API}. ${e.message}`);
+  }
+  let data;
+  try{data=await res.json()}catch{
+    throw new Error(`Server returned non-JSON response (${res.status}).`);
+  }
+  if(!res.ok)throw new Error(data.error||data.message||`Request failed (${res.status})`);
+  return data;
+
+},[token]);
+
+ const submitAuth=async(e)=>{
+  e.preventDefault();
+  setAuthBusy(true);
+  setAuthError("");
+  try{
+   const endpoint=authMode==="login"?"/api/auth/login":"/api/auth/register";
+   const payload=authMode==="login"?{email:authForm.email,password:authForm.password}:authForm;
+   const data=await api(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+   if(authMode==="register"){
+    setAuthMode("login");
+    setAuthError("Registration successful. Please log in.");
+    setAuthForm({...authForm,password:""});
+   }else{
+    if(!data.access_token)throw new Error("Login response did not include an access token.");
+    localStorage.setItem("cropwise_token",data.access_token);
+    setToken(data.access_token);
+    setAuthForm({name:"",email:"",password:""});
+   }
+  }catch(err){setAuthError(err.message)}
+  finally{setAuthBusy(false)}
+ };
+
+ const logout=()=>{
+  localStorage.removeItem("cropwise_token");
+  setToken("");
+  setReports([]);
+  setWeather(null);
+  setRecommendations([]);
+  setPage("dashboard");
+ };
+
+ const loadWeather=useCallback(async(nextCoords=coords)=>{
+  setLoadingWeather(true);
+  setWeatherError("");
+  setBackendError("");
+  try{
+   if(nextCoords.lat==null||nextCoords.lon==null){
+    throw new Error("Location coordinates are missing. Click Use My Location first.");
+   }
+   const d=await api("/api/weather/current",{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({
+     latitude:Number(nextCoords.lat),
+     longitude:Number(nextCoords.lon)
+    })
+   });
+   const weatherData=d.data||d.weather||d;
+   if(!weatherData||(!weatherData.current&&!weatherData.daily)){
+    throw new Error(d.message||"Weather service returned an unexpected response. Check the Flask weather API response.");
+   }
+   setWeather(weatherData);
+  }catch(e){
+   setWeatherError(e.message);
+   setBackendError(e.message);
+  }finally{
+   setLoadingWeather(false);
+  }
+ },[api,coords]);
  const useMyLocation=()=>{if(!navigator.geolocation){setLocationMessage("Geolocation is not supported by this browser.");return}setLocationMessage("Requesting location permission…");navigator.geolocation.getCurrentPosition(pos=>{const next={lat:Number(pos.coords.latitude.toFixed(5)),lon:Number(pos.coords.longitude.toFixed(5)),source:"device"};setCoords(next);setLocationMessage(`Using your device location: ${next.lat}, ${next.lon}`);loadWeather(next)},err=>setLocationMessage(err.code===1?"Location permission was denied. Allow location access in your browser and retry.":"Could not get your location. Check device location services and retry."),{enableHighAccuracy:true,timeout:12000,maximumAge:60000})};
  const stopCamera=()=>{cameraStreamRef.current?.getTracks().forEach(track=>track.stop());cameraStreamRef.current=null;setCameraOpen(false)};
  const openCamera=async()=>{setCameraError("");if(!navigator.mediaDevices?.getUserMedia){setCameraError("Camera access is unavailable here. Open this site in Chrome/Edge on localhost or HTTPS, or choose an image file.");return}try{const stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}},audio:false});cameraStreamRef.current=stream;setCameraOpen(true);setTimeout(()=>{if(videoRef.current){videoRef.current.srcObject=stream;videoRef.current.play().catch(()=>{})}},50)}catch(err){setCameraError(`Could not open camera: ${err.message}. Allow camera permission or use Choose photo.`)}};
@@ -77,7 +154,7 @@ function App(){
  useEffect(()=>()=>{cameraStreamRef.current?.getTracks().forEach(track=>track.stop())},[]);
  const loadCrops=useCallback(async()=>{try{const d=await api("/api/crops");setCrops(d.crops||[])}catch(e){setBackendError(e.message)}},[api]);
  const loadReports=useCallback(async()=>{try{const d=await api("/api/reports");setReports(d.reports||[])}catch(e){setReportError(e.message)}},[api]);
- useEffect(()=>{loadWeather();loadCrops();loadReports()},[loadWeather,loadCrops,loadReports]);
+ useEffect(()=>{if(token)loadReports()},[token,loadReports]);
  const current=weather?.current;
  const runRecommend=async(e)=>{e?.preventDefault();setBusy(true);setRecommendError("");try{const d=await api("/api/recommend",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(form)});setRecommendations(d.recommendations||[])}catch(e){setRecommendError(e.message)}finally{setBusy(false)}};
  const saveReport=async(title,kind,details)=>{try{await api("/api/reports",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title,kind,details})});await loadReports();setVoiceMessage("Report saved.")}catch(e){setReportError(e.message)}};
@@ -119,7 +196,7 @@ function App(){
    <div className="weather-main"><div className="weather-top"><CloudSun size={36}/><span>Current conditions</span></div>{loadingWeather?<p>{t.loading}</p>:current?<><div className="temperature">{current.temperature_2m}<sup>°C</sup></div><p>Updated {current.time?.replace("T"," ")}</p><div className="weather-stats"><div><Droplets/><b>{current.relative_humidity_2m}%</b><span>{t.humidity}</span></div><div><Wind/><b>{current.wind_speed_10m} km/h</b><span>{t.wind}</span></div><div><CloudSun/><b>{current.precipitation} mm</b><span>{t.rain}</span></div></div></>:<p>{weatherError||"Weather unavailable."}</p>}</div>
    <div className="forecast"><h3>3-day outlook</h3>{weather?.daily?.time?.map((d,i)=><div className="forecast-row" key={d}><span>{d}</span><span>{weather.daily.temperature_2m_min[i]}° / {weather.daily.temperature_2m_max[i]}°C</span><b>{weather.daily.precipitation_probability_max[i]}% rain</b></div>)}</div>
   </div>
-  <div className="cards-grid"><button className="feature-card" onClick={()=>setPage("advisor")}><div className="feature-icon green"><Sprout/></div><h3>{t.recommend}</h3><p>Compare soil pH, NPK, temperature and rainfall with crop suitability ranges.</p><span>Open advisor →</span></button><button className="feature-card" onClick={()=>setPage("disease")}><div className="feature-icon orange"><Camera/></div><h3>{t.diseaseTitle}</h3><p>Upload or capture a leaf photo and connect a plant disease image model.</p><span>Check a leaf →</span></button><button className="feature-card" onClick={()=>setPage("market")}><div className="feature-icon blue"><ShoppingBasket/></div><h3>{t.marketTitle}</h3><p>Search official mandi records when the government API is configured.</p><span>Search prices →</span></button></div>
+  <div className="cards-grid"><button className="feature-card" onClick={()=>setPage("farms")}><div className="feature-icon green"><Building2/></div><h3>Farm Management</h3><p>{farms.length} farm(s) saved. Manage your farm profiles and active farm.</p><span>Manage farms →</span></button><button className="feature-card" onClick={()=>setPage("advisor")}><div className="feature-icon green"><Sprout/></div><h3>{t.recommend}</h3><p>Compare soil pH, NPK, temperature and rainfall with crop suitability ranges.</p><span>Open advisor →</span></button><button className="feature-card" onClick={()=>setPage("disease")}><div className="feature-icon orange"><Camera/></div><h3>{t.diseaseTitle}</h3><p>Upload or capture a leaf photo and connect a plant disease image model.</p><span>Check a leaf →</span></button><button className="feature-card" onClick={()=>setPage("market")}><div className="feature-icon blue"><ShoppingBasket/></div><h3>{t.marketTitle}</h3><p>Search official mandi records when the government API is configured.</p><span>Search prices →</span></button></div>
  </>,
  advisor:<><div className="page-heading"><span className="eyebrow">FIELD PLANNER</span><h1>{t.advisor}</h1><p>Enter measured values for a transparent baseline recommendation.</p></div><div className="two-col"><form className="panel form-panel" onSubmit={runRecommend}><h2><FlaskConical/> {t.soil}</h2><div className="form-grid">
  <label>{t.place}<input value={form.place} onChange={e=>setForm({...form,place:e.target.value})} placeholder="e.g. Vijayapura" /></label>
@@ -132,9 +209,26 @@ function App(){
  market:<><div className="page-heading"><span className="eyebrow">OFFICIAL DATA INTEGRATION</span><h1>{t.marketTitle}</h1><p>{t.marketHint}</p></div><form className="panel market-form" onSubmit={searchMarket}><label>{t.commodity}<input value={marketForm.commodity} onChange={e=>setMarketForm({...marketForm,commodity:e.target.value})} placeholder="Tomato"/></label><label>{t.state}<input value={marketForm.state} onChange={e=>setMarketForm({...marketForm,state:e.target.value})} placeholder="Karnataka"/></label><label>{t.district}<input value={marketForm.district} onChange={e=>setMarketForm({...marketForm,district:e.target.value})} placeholder="Bijapur"/></label><button className="button primary"><Search/>{t.search}</button></form><div className="panel official-links"><b>{t.marketSources}</b><a href="https://www.remsl.in/" target="_blank" rel="noreferrer">{t.rems} ↗</a><a href="https://www.enam.gov.in/web/dashboard/agmarknet" target="_blank" rel="noreferrer">{t.enam} — choose state, district, APMC and commodity ↗</a><a href="https://karnataka.data.gov.in/catalog/current-daily-price-various-commodities-various-markets-mandi" target="_blank" rel="noreferrer">{t.openData} ↗</a><p>These official links open the source website directly. Data freshness and market coverage vary; check the date and unit shown by the source.</p></div>{marketError&&<div className="alert warning"><AlertTriangle/><div><b>Market data unavailable</b><p>{marketError}</p></div></div>}{market&&<div className="panel"><h2>Market records ({market.count})</h2>{market.records?.length?<div className="table-wrap"><table><thead><tr>{Object.keys(market.records[0]).slice(0,8).map(k=><th key={k}>{k.replaceAll("_"," ")}</th>)}</tr></thead><tbody>{market.records.map((row,i)=><tr key={i}>{Object.keys(market.records[0]).slice(0,8).map(k=><td key={k}>{row[k]??"—"}</td>)}</tr>)}</tbody></table></div>:<p>No records returned for these filters. Try another commodity or district.</p>}<p className="fine-print">{market.note}</p><button className="button secondary" onClick={()=>saveReport(`Mandi price search: ${marketForm.commodity}`,"market",JSON.stringify({filters:marketForm,source:market.source,count:market.count,records:market.records,note:market.note,checkedAt:new Date().toISOString()},null,2))}><Save size={15}/> Save market report</button></div>}</>,
  library:<><div className="page-heading"><span className="eyebrow">FIELD REFERENCE</span><h1>{t.libraryTitle}</h1><p>General crop suitability ranges; local season and soil conditions matter.</p></div><div className="library-grid">{crops.map(c=><article className="panel crop-card" key={c.name}><div className="crop-emblem"><Sprout/></div><h3>{lang==="kn"?c.kn:c.name}</h3><span className="pill">{c.season}</span><div className="range-row"><span>Soil pH</span><b>{c.ph[0]}–{c.ph[1]}</b></div><div className="range-row"><span>Rainfall</span><b>{c.rain[0]}–{c.rain[1]} mm</b></div><div className="range-row"><span>Temperature</span><b>{c.temp[0]}–{c.temp[1]}°C</b></div><p>{c.note}</p></article>)}</div></>,
  reports:<><div className="page-heading"><span className="eyebrow">YOUR FARM NOTES</span><h1>{t.reportsTitle}</h1><p>Reports are stored locally in the backend SQLite database.</p></div>{reportError&&<div className="alert error">{reportError}</div>}{reports.length===0?<div className="panel empty-state"><Save size={38}/><p>{t.noReports}</p></div>:<div className="reports-list">{reports.map(r=><article className="panel report" key={r.id}><div><span className="pill">{r.kind}</span><h3>{r.title}</h3><small>{new Date(r.created_at).toLocaleString()}</small><ReportDetails details={r.details} lang={lang}/><div className="report-actions"><button className="button secondary" onClick={()=>{const w=window.open("","_blank","width=900,height=700");if(!w)return;w.document.write(printableReportHtml(r,lang));w.document.close()}}><Save size={15}/> {t.printPdf}</button></div></div><CheckCircle2/></article>)}</div>}</>
- }),[t,lang,backendError,loadingWeather,weather,current,weatherError,form,recommendations,busy,recommendError,image,disease,diseaseError,marketForm,market,marketError,crops,reports,reportError,voiceMessage]);
- return <div className="app-shell"><aside className="sidebar"><div className="brand"><div className="brand-mark"><Sprout/></div><div><b>CropWise</b><span>SMART AGRICULTURE</span></div><button className="mobile-close" onClick={()=>document.body.classList.remove("nav-open")}><X/></button></div><div className="nav-label">WORKSPACE</div><nav>{nav.map(([id,label,Icon])=><button key={id} className={`nav-item ${page===id?"active":""}`} onClick={()=>{setPage(id);document.body.classList.remove("nav-open")}}><Icon size={19}/><span>{t[id]||label}</span>{id==="reports"&&reports.length>0&&<i>{reports.length}</i>}</button>)}</nav><div className="sidebar-bottom"><div className="side-tip"><Leaf/><b>Grow with confidence</b><p>Use measured soil values and confirm important decisions locally.</p></div><small>CropWise · Local build</small></div></aside>
- <main className="main"><header className="topbar"><button className="mobile-menu" onClick={()=>document.body.classList.add("nav-open")}><Menu/></button><div className="crumb">Workspace <span>/</span> {t[page]||page}</div><div className="top-actions"><button className="language-button" onClick={()=>setLang(lang==="en"?"kn":"en")}><Languages size={17}/>{t.language}</button><div className="avatar">CW</div></div></header><div className="page-content">{content[page]}</div><footer>CropWise · Practical agriculture guidance <span>•</span> Not a substitute for local expert advice</footer></main>
+ }),[t,lang,backendError,loadingWeather,weather,current,weatherError,form,recommendations,busy,recommendError,image,disease,diseaseError,marketForm,market,marketError,crops,reports,reportError,voiceMessage,farms,activeFarmId,farmForm,farmError,farmMessage,farmBusy,editingFarmId]);
+ if(!token)return(
+  <div style={{minHeight:"100vh",display:"grid",placeItems:"center",background:"#f1f6f1",padding:20,boxSizing:"border-box"}}>
+   <form onSubmit={submitAuth} style={{background:"#fff",padding:32,borderRadius:18,width:"100%",maxWidth:420,boxShadow:"0 10px 35px #0001",boxSizing:"border-box"}}>
+    <h1 style={{color:"#17683f",margin:"0 0 8px"}}>CropWise</h1>
+    <p style={{marginTop:0}}>{authMode==="login"?"Welcome back. Log in to continue.":"Create your farmer account."}</p>
+    {authMode==="register"&&<input required placeholder="Full name" autoComplete="name" value={authForm.name} onChange={e=>setAuthForm({...authForm,name:e.target.value})} style={{width:"100%",padding:12,marginBottom:12,boxSizing:"border-box"}}/>}
+    <input required type="email" placeholder="Email address" autoComplete="email" value={authForm.email} onChange={e=>setAuthForm({...authForm,email:e.target.value})} style={{width:"100%",padding:12,marginBottom:12,boxSizing:"border-box"}}/>
+    <input required type="password" minLength={8} placeholder="Password (minimum 8 characters)" autoComplete={authMode==="login"?"current-password":"new-password"} value={authForm.password} onChange={e=>setAuthForm({...authForm,password:e.target.value})} style={{width:"100%",padding:12,marginBottom:12,boxSizing:"border-box"}}/>
+    {authError&&<p role="alert" style={{color:authError.startsWith("Registration successful")?"#17683f":"#b42318"}}>{authError}</p>}
+    <button type="submit" disabled={authBusy} style={{width:"100%",padding:13,background:"#17683f",color:"#fff",border:0,borderRadius:8,cursor:"pointer"}}>{authBusy?"Please wait...":authMode==="login"?"Log in":"Create account"}</button>
+    <p style={{textAlign:"center",marginTop:18}}>{authMode==="login"?"New farmer? ":"Already registered? "}
+     <button type="button" onClick={()=>{setAuthMode(authMode==="login"?"register":"login");setAuthError("")}} style={{border:0,background:"none",color:"#17683f",cursor:"pointer",fontWeight:"bold"}}>{authMode==="login"?"Register":"Log in"}</button>
+    </p>
+   </form>
+  </div>
+ );
+
+ return <div className="app-shell"><aside className="sidebar"><div className="brand"><div className="brand-mark"><Sprout/></div><div><b>CropWise</b><span>SMART AGRICULTURE</span></div><button className="mobile-close" onClick={()=>document.body.classList.remove("nav-open")}><X/></button></div><div className="nav-label">WORKSPACE</div><nav>{nav.map(([id,label,Icon])=><button key={id} className={`nav-item ${page===id?"active":""}`} onClick={()=>{setPage(id);document.body.classList.remove("nav-open")}}><Icon size={19}/><span>{t[id]||label}</span>{id==="reports"&&reports.length>0&&<i>{reports.length}</i>}{id==="farms"&&farms.length>0&&<i>{farms.length}</i>}</button>)}</nav><div className="sidebar-bottom"><div className="side-tip"><Leaf/><b>Grow with confidence</b><p>Use measured soil values and confirm important decisions locally.</p></div><small>CropWise · Local build</small></div></aside>
+ <main className="main"><header className="topbar"><button className="mobile-menu" onClick={()=>document.body.classList.add("nav-open")}><Menu/></button><div className="crumb">Workspace <span>/</span> {t[page]||page}</div><div className="top-actions"><button className="language-button" onClick={()=>setLang(lang==="en"?"kn":"en")}><Languages size={17}/>{t.language}</button><button className="language-button" onClick={logout} title="Log out">Log out</button><div className="avatar">CW</div></div></header><div className="page-content">{content[page]}</div><footer>CropWise · Practical agriculture guidance <span>•</span> Not a substitute for local expert advice</footer></main>
  <section className="voice-widget"><div className="voice-head"><div className="voice-icon"><Mic size={18}/></div><div><b>{t.assistant}</b><small>{t.assistantHint}</small></div><button className="icon-button" onClick={()=>speak(voiceMessage||t.assistantReady)} title="Read response"><Volume2 size={16}/></button></div><div className="voice-body">{voiceText&&<p className="heard">“{voiceText}”</p>}{voiceMessage&&<p>{voiceMessage}</p>}<button className="button voice-button" onClick={startVoice} disabled={listening}>{listening?<><MicOff/>{t.listening}</>:<><Mic/>{t.speak}</>}</button></div></section>
  </div>
 }

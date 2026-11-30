@@ -1,0 +1,13 @@
+image_file,crop_labels,diagnosis_labels,crop_conflict,healthy_condition_conflict
+images/00266.jpg,Groundnut; Potato,Aphids; Late Blight; Leaf Spot,True,False
+images/00276.jpg,Potato,Aphids; Healthy,False,True
+images/00326.jpg,Bhindi; Strawberry,Aphids; Jassids; Thrips,True,False
+images/00348.jpg,Banana,Healthy; Sigatoka Leaf Spot,False,True
+images/00378.jpg,Cabbage; Cauliflower,Cutworms; Diamondback Moth,True,False
+images/00692.jpg,Chickpea; Red gram,Botrytis Gray Mold; Healthy,True,True
+images/00696.jpg,Bitter gourd; Ridge gourd,Mosaic Virus; Whiteflies,True,False
+images/00775.jpg,Bean; Kidney bean,Healthy,True,False
+images/00799.jpg,Maize,Healthy; Nitrogen Deficiency,False,True
+images/00811.jpg,Rice; Wheat,Healthy; Nitrogen Deficiency,True,True
+images/00815.jpg,Bean; Cowpea,Leaf Hopper; Powdery Mildew,True,False
+images/00851.jpg,Bottle gourd; Brinjal,Red Pumpkin Beetle; Shoot and Fruit Borer,True,False
